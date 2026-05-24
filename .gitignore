@@ -1,0 +1,108 @@
+# ========== Python / FastAPI 后端 ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 测试与类型检查
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ========== Node / React 前端 ==========
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Vite
+.vite/
+
+# 前端构建与日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ========== 环境变量与密钥 ==========
+.env
+.env.*
+!.env.example
+
+# ========== 数据库与本地数据 ==========
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# 脚本生成的示例图片（可本地重新生成）
+backend/sample_images/
+sample_images/
+
+# ========== 导出与临时文件 ==========
+*.pdf
+!docs/**/*.pdf
+
+# ========== IDE / 编辑器 ==========
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Cursor
+.cursor/
+
+# ========== 操作系统 ==========
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ========== 其他 ==========
+*.log
+*.tmp
+*.temp
+.cache/
